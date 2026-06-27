@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/DownloadButton.tsx","./src/components/Resume.tsx","./src/data/resume.ts","./src/lib/createResumePdf.ts"],"version":"5.9.3"}
